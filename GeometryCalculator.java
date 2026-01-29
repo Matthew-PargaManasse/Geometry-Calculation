@@ -3,9 +3,6 @@ import java.util.Scanner;
 /**
  * Area and Volume Calculator
  * Matthew A. Parga-Manasse
- * Study.com
- * Computer Science 109
- * Martin Gibbs
  * January 28, 2026
  * 
  * Purpose: To demonstrate Object-Oriented Programming in Java.
@@ -198,3 +195,4 @@ public class GeometryCalculator {
             return Math.PI * Math.pow(radius, 2) * height;
         }
     }
+
